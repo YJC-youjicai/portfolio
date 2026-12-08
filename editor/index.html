@@ -259,6 +259,8 @@
   .works{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
   .work{border:1px solid var(--line);overflow:hidden;background:var(--panel);transition:.4s}
   .work:hover{border-color:rgba(255,255,255,.22);transform:translateY(-3px)}
+  .works--wide{grid-template-columns:repeat(2,1fr);gap:16px}
+  .works--wide .work__cv,.works--wide .work__cv--img{aspect-ratio:16/9}
   .work__cv{position:relative;aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;overflow:hidden}
   .work__cv--img{aspect-ratio:3/4;display:block}
   .work__cv--img::before,.work__cv--img::after{display:none}
@@ -349,7 +351,7 @@
     .switch button{padding:6px 8px;font-size:11.5px;white-space:nowrap}
     .brand__txt{display:none}
     .rside{grid-template-columns:1fr}
-    .works{grid-template-columns:1fr}
+    .works,.works--wide{grid-template-columns:1fr}
     .cta{flex-direction:column;align-items:flex-start}
     .rhead__name{font-size:26px}
   }
@@ -475,7 +477,7 @@
 
         <div class="blk">
           <div class="blk__head"><span class="blk__no">06</span><h2 class="blk__t">作品</h2><span class="blk__rule"></span></div>
-          <div class="works">
+          <div class="works works--wide">
             <div class="work"><div class="work__cv"><span class="work__kind">口播</span><span class="work__no">01</span></div><div class="work__in"><span class="work__t">主理人口播精剪</span><span class="work__d">12 条 · 降噪 / 大字报字幕</span></div></div>
             <div class="work"><div class="work__cv"><span class="work__kind">漫剧</span><span class="work__no">02</span></div><div class="work__in"><span class="work__t">海外 AIGC 漫剧</span><span class="work__d">剪辑 / 打轴 / 配音 / 调色</span></div></div>
             <div class="work"><div class="work__cv"><span class="work__kind">宣传片</span><span class="work__no">03</span></div><div class="work__in"><span class="work__t">企业宣传片</span><span class="work__d">剪辑 + 特效包装</span></div></div>
