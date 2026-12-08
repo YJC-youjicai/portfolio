@@ -599,6 +599,10 @@
     var active = document.querySelector('.view.is-active');
     if(!active) return;
     var items = active.querySelectorAll('.blk, .modes, .rhead__stats, .rside .fcard');
+    if(!('IntersectionObserver' in window)){
+      Array.prototype.forEach.call(items, function(el){ el.classList.add('rv','in'); });
+      return;
+    }
     Array.prototype.forEach.call(items, function(el, i){
       el.classList.add('rv');
       el.style.transitionDelay = Math.min(i,5)*45 + 'ms';
@@ -628,6 +632,8 @@
     var tEl = document.getElementById('vplayerTitle'), nEl = document.getElementById('vplayerNote');
     function show(card){
       var src = card.getAttribute('data-video'); if(!src) return;
+      var cover = card.querySelector('img');
+      if(cover && v.getAttribute('poster') !== cover.src) v.setAttribute('poster', cover.src);
       if(v.getAttribute('src') !== src){ v.setAttribute('src', src); v.load(); }
       if(tEl) tEl.innerHTML = (card.getAttribute('data-title')||'预览片') + ' <em>预览版</em>';
       if(nEl) nEl.textContent = card.getAttribute('data-sub') || '';
