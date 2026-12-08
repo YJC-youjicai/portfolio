@@ -260,6 +260,10 @@
   .work{border:1px solid var(--line);overflow:hidden;background:var(--panel);transition:.4s}
   .work:hover{border-color:rgba(255,255,255,.22);transform:translateY(-3px)}
   .works--wide{grid-template-columns:repeat(2,1fr);gap:16px}
+  .works__cat{grid-column:1/-1;display:flex;align-items:center;gap:12px;margin:8px 0 0}
+  .works__cat span{font-size:11.5px;letter-spacing:.16em;color:var(--ac)}
+  .works__cat::after{content:"";flex:1;height:1px;background:var(--line)}
+  .works__empty{grid-column:1/-1;font-size:12.5px;color:var(--muted);padding:2px 0 6px}
   .works--wide .work__cv,.works--wide .work__cv--img{aspect-ratio:16/9}
   .work__cv{position:relative;aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;overflow:hidden}
   .work__cv--img{aspect-ratio:3/4;display:block}
@@ -478,12 +482,12 @@
         <div class="blk">
           <div class="blk__head"><span class="blk__no">06</span><h2 class="blk__t">作品</h2><span class="blk__rule"></span></div>
           <div class="works works--wide">
-            <div class="work"><div class="work__cv"><span class="work__kind">口播</span><span class="work__no">01</span></div><div class="work__in"><span class="work__t">主理人口播精剪</span><span class="work__d">12 条 · 降噪 / 大字报字幕</span></div></div>
-            <div class="work"><div class="work__cv"><span class="work__kind">漫剧</span><span class="work__no">02</span></div><div class="work__in"><span class="work__t">海外 AIGC 漫剧</span><span class="work__d">剪辑 / 打轴 / 配音 / 调色</span></div></div>
-            <div class="work"><div class="work__cv"><span class="work__kind">宣传片</span><span class="work__no">03</span></div><div class="work__in"><span class="work__t">企业宣传片</span><span class="work__d">剪辑 + 特效包装</span></div></div>
-            <div class="work"><div class="work__cv"><span class="work__kind">纪实</span><span class="work__no">04</span></div><div class="work__in"><span class="work__t">赛事活动纪实</span><span class="work__d">单反 / 无人机现场拍摄</span></div></div>
-            <div class="work"><div class="work__cv"><span class="work__kind">研学</span><span class="work__no">05</span></div><div class="work__in"><span class="work__t">澳门大学研学片</span><span class="work__d">拍摄 + 后期</span></div></div>
-            <div class="work"><div class="work__cv"><span class="work__kind">设计</span><span class="work__no">06</span></div><div class="work__in"><span class="work__t">活动海报与推文排版</span><span class="work__d">PS / AI / 秀米</span></div></div>
+            <div class="works__cat"><span>宣传片</span></div><div class="work"><div class="work__cv"><span class="work__kind">宣传片</span><span class="work__no">01</span></div><div class="work__in"><span class="work__t">企业宣传片</span><span class="work__d">剪辑 + 特效包装</span></div></div>
+            <div class="works__cat"><span>剧情片</span></div><div class="work"><div class="work__cv"><span class="work__kind">漫剧</span><span class="work__no">02</span></div><div class="work__in"><span class="work__t">海外 AIGC 漫剧</span><span class="work__d">剪辑 / 打轴 / 配音 / 调色</span></div></div>
+            <div class="works__cat"><span>口播</span></div><div class="work"><div class="work__cv"><span class="work__kind">口播</span><span class="work__no">03</span></div><div class="work__in"><span class="work__t">主理人口播精剪</span><span class="work__d">12 条 · 降噪 / 大字报字幕</span></div></div>
+            <div class="works__cat"><span>广告</span></div><div class="works__empty">广告类作品整理中，待补充</div>
+            <div class="works__cat"><span>其他</span></div><div class="work"><div class="work__cv"><span class="work__kind">纪实</span><span class="work__no">04</span></div><div class="work__in"><span class="work__t">赛事活动纪实</span><span class="work__d">单反 / 无人机现场拍摄</span></div></div><div class="work"><div class="work__cv"><span class="work__kind">研学</span><span class="work__no">05</span></div><div class="work__in"><span class="work__t">澳门大学研学片</span><span class="work__d">拍摄 + 剪辑</span></div></div><div class="work"><div class="work__cv"><span class="work__kind">设计</span><span class="work__no">06</span></div><div class="work__in"><span class="work__t">活动海报与推文排版</span><span class="work__d">小红书 / 公众号视觉</span></div></div>
+            <div class="works__cat"><span>Vlog</span></div><div class="works__empty">剪着玩的，比较粗略，放最后</div>
           </div>
         </div>
 
