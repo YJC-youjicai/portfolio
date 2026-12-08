@@ -234,6 +234,7 @@
   .edu__row{margin-top:12px;font-size:14.75px;line-height:1.85;color:var(--ink-dim);display:flex;gap:10px}
   .edu__row em{font-style:normal;color:var(--muted);flex:none;letter-spacing:.06em}
 
+  .jobs{border:1px solid var(--line);padding:18px}
   .job{padding-bottom:clamp(18px,2.4vw,26px);margin-bottom:clamp(18px,2.4vw,26px);border-bottom:1px dashed var(--line)}
   .job:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
   .job__top{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
@@ -242,7 +243,7 @@
   .job__role{display:block;margin-top:4px;font-size:12px;letter-spacing:.1em;color:var(--ac)}
   .job__list{margin-top:12px;display:flex;flex-direction:column;gap:9px}
   .job__list p{display:flex;gap:10px;font-size:15.1px;line-height:1.85;color:var(--ink-dim)}
-  .job__list p::before{content:"";flex:none;width:4px;height:4px;margin-top:10px;border-radius:50%;background:var(--line-strong)}
+  .job__list p::before{content:"—";flex:none;color:var(--ac);opacity:.75;width:auto;height:auto;margin-top:0;border-radius:0;background:none}
   .job__list b{font-weight:500;color:var(--ink)}
 
   .proj{border:1px solid var(--line);padding:18px;margin-bottom:12px}
@@ -597,6 +598,19 @@
     setTimeout(queueFocus, 260);
     setTimeout(queueFocus, 900);
   }
+
+  (function wrapJobs(){
+    Array.prototype.forEach.call(document.querySelectorAll('.rbody .blk'), function(blk){
+      var jobs = Array.prototype.filter.call(blk.children, function(el){
+        return el.classList && el.classList.contains('job');
+      });
+      if(jobs.length < 2) return;
+      var box = document.createElement('div');
+      box.className = 'jobs';
+      blk.insertBefore(box, jobs[0]);
+      jobs.forEach(function(el){ box.appendChild(el); });
+    });
+  })();
 
   var focusRaf = 0;
   function updateFocus(){
