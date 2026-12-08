@@ -6,6 +6,14 @@
 
 https://YJC-youjicai.github.io/portfolio/
 
+## 分栏独立页面（可单独分享）
+
+- AI 短剧制作：https://yjc-youjicai.github.io/portfolio/director/
+- 新媒体运营：https://yjc-youjicai.github.io/portfolio/operator/
+- 视频剪辑：https://yjc-youjicai.github.io/portfolio/editor/
+
+三个页面各自独立成页（只含本栏内容，顶部有返回总览入口），适合按岗位分别发送。
+
 ## 特点
 
 - 单页 hash 路由：`#/director`、`#/operator`、`#/editor` 三个栏目可直接分享

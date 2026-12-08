@@ -53,7 +53,7 @@
   body[data-theme="dark"][data-mode="editor"]{--ac:#d1795a; --ac-soft:#e9ac8e}
 
   *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;overflow-x:hidden}
   body{
     background:var(--bg);color:var(--ink);font-family:var(--sans);
     font-weight:300;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1,"onum" 0;
@@ -166,6 +166,7 @@
   .rhead__lead b{font-weight:500;color:var(--ac-soft)}
   .rhead__stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
     border:1px solid var(--line);margin-top:clamp(24px,3.4vw,36px)}
+  .rhead__stats--2{grid-template-columns:repeat(2,1fr)}
   .rhead__stats .s{background:var(--bg);padding:18px 16px}
   .s__n{font-family:var(--display);font-size:clamp(19px,2.6vw,27px);color:var(--ac-soft);line-height:1.25;display:block}
   .s__l{display:block;font-size:11px;color:var(--muted);letter-spacing:.06em;margin-top:6px;line-height:1.6}
@@ -262,6 +263,7 @@
   .rv{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.2,.7,.3,1),transform .8s cubic-bezier(.2,.7,.3,1)}
   .rv.in{opacity:1;transform:none}
 
+  @media(max-width:1400px){.wrap.resume{padding-left:var(--pad);padding-right:var(--pad)}}
   @media(max-width:1120px){.works{grid-template-columns:repeat(2,1fr)}.honors{grid-template-columns:1fr}}
   @media(max-width:1080px){
     .rbody{grid-template-columns:1fr}
@@ -271,6 +273,7 @@
     .modes{grid-template-columns:1fr}
     .mode{min-height:0}
     .rhead__stats{grid-template-columns:repeat(2,1fr)}
+    .rhead__stats--2{grid-template-columns:1fr}
   }
   @media(max-width:620px){
     :root{--nav-h:56px}
@@ -365,10 +368,10 @@
       <p class="rhead__lead">
         把文字剧本变成可交付的成片：<b>AI 生图 / 视频生成 → 剪辑 → 字幕 → 配音 → 调色</b>，一条链路一个人跑完，并保持稳定交付。
       </p>
-      <div class="rhead__stats">
+      <div class="rhead__stats rhead__stats--2">
         <div class="s"><span class="s__n">全流程</span><span class="s__l">海外 AIGC 漫剧独立成片</span></div>
-        <div class="s"><span class="s__n">10 余家</span><span class="s__l">商家合作与约稿邀约</span></div>
-        <div class="s"><span class="s__n">2 篇</span><span class="s__l">品牌官方投流内容</span></div>
+        
+        
         <div class="s"><span class="s__n">10 / 334</span><span class="s__l">年级排名 · 连续三年奖学金</span></div>
       </div>
     </div>
@@ -381,7 +384,7 @@
           <div class="str">
             <div class="str__item"><h3>AIGC 全流程实战经验</h3><p>具备海外 AIGC 漫剧独立剪辑与成片输出经验，熟练掌握「AI 生图 / 视频生成 → 剪辑 → 字幕 → 配音 → 调色」的 AI 短剧完整工作流，能保障内容的持续稳定交付。</p></div>
             <div class="str__item"><h3>AI 工具链深度应用</h3><p>熟练运用 Midjourney、LiblibAI 进行角色设定与场景抽帧生图，掌握 Doubao-Seedance-2.0、即梦等 AIGC 视频生成工具；曾为项目搭建 LiblibAI 生图工作流，大幅提升批量出图效率。</p></div>
-            <div class="str__item"><h3>短视频网感与出海潜力</h3><p>具备从选题、拍摄到剪辑、发布的全流程独立执行能力。独立运营小红书账号（粉丝 271、获赞 5237，<b>2 篇获品牌官方投流，合作商家 10 余家</b>），网感敏锐，能快速适应海外短剧的叙事节奏与受众偏好。</p></div>
+            <div class="str__item"><h3>短视频网感与出海潜力</h3><p>具备从选题、拍摄到剪辑、发布的全流程独立执行能力，网感敏锐，能快速适应海外短剧的叙事节奏与受众偏好。</p></div>
             <div class="str__item"><h3>复合型技能栈</h3><p>数字媒体技术专业背景，熟练使用 PR、剪映、AE、PS 等后期软件，懂技术更懂内容，能高效配合编剧与策划团队完成剧本可视化。</p></div>
           </div>
         </div>
@@ -746,7 +749,7 @@
       </p>
       <div class="rhead__stats">
         <div class="s"><span class="s__n">12 条</span><span class="s__l">主理人口播系列精剪</span></div>
-        <div class="s"><span class="s__n">271</span><span class="s__l">小红书粉丝 · 获赞 5237</span></div>
+        <div class="s"><span class="s__n">4 类</span><span class="s__l">赛事 · 活动 · 宣传片 · 漫剧</span></div>
         <div class="s"><span class="s__n">1000+</span><span class="s__l">公众号单篇最高阅读</span></div>
         <div class="s"><span class="s__n">1 封</span><span class="s__l">澳门大学推荐信 · 汇报全场第一</span></div>
       </div>
@@ -758,7 +761,7 @@
         <div class="blk">
           <div class="blk__head"><span class="blk__no">01</span><h2 class="blk__t">核心优势</h2><span class="blk__rule"></span></div>
           <div class="str">
-            <div class="str__item"><h3>爆款短视频操盘经验</h3><p>具备从选题策划、脚本撰写、拍摄到后期剪辑、发布互动的全流程独立执行能力。独立运营小红书账号（粉丝 271、获赞 5237，2 篇获品牌官方投流，合作商家 10 余家），网感良好。</p></div>
+            <div class="str__item"><h3>爆款短视频操盘经验</h3><p>具备从选题策划、脚本撰写、拍摄到后期剪辑、发布互动的全流程独立执行能力，网感良好，能快速匹配商业与纪实类项目的节奏要求。</p></div>
             <div class="str__item"><h3>口播与商业视频精剪</h3><p>擅长人物口播视频的精剪与包装，精通音频降噪、字幕打轴、网感花字及节奏卡点；具备丰富的赛事 / 活动纪实视频、企业宣传片剪辑经验。</p></div>
             <div class="str__item"><h3>全栈式后期技能</h3><p>数字媒体技术专业出身，熟练使用 PR、AE、剪映、PS 等主流后期与设计软件；具备单反及无人机航拍经验，能独立完成从素材拍摄到成片输出的完整链路。</p></div>
             <div class="str__item"><h3>复合型创意能力</h3><p>懂技术（三维建模 / UE5）更懂内容，能熟练将 AI 工具（Midjourney / 即梦）融入视频素材生成与包装，为视频创意提供更多视觉可能。</p></div>
