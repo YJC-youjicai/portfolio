@@ -266,6 +266,12 @@
   .works__empty{grid-column:1/-1;font-size:12.5px;color:var(--muted);padding:2px 0 6px}
   .works--wide .work--video .work__kind{display:none}
   .works--wide .work__cv,.works--wide .work__cv--img{aspect-ratio:16/9}
+  .works__railhint{grid-column:1/-1;font-size:11px;letter-spacing:.12em;color:var(--muted);margin:-4px 0 2px}
+  .works__rail{grid-column:1/-1;display:flex;gap:14px;overflow-x:auto;overflow-y:hidden;padding:2px 0 12px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+  .works__rail::-webkit-scrollbar{height:4px}
+  .works__rail::-webkit-scrollbar-thumb{background:rgba(27,25,22,.2);border-radius:2px}
+  .works--wide .works__rail .work{flex:0 0 208px;scroll-snap-align:start}
+  .works--wide .works__rail .work__cv,.works--wide .works__rail .work__cv--img{aspect-ratio:9/16}
   .work__cv{position:relative;aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;overflow:hidden}
   .work__cv--img{aspect-ratio:3/4;display:block}
   .work__cv--img::before,.work__cv--img::after{display:none}
@@ -357,6 +363,7 @@
     .brand__txt{display:none}
     .rside{grid-template-columns:1fr}
     .works,.works--wide{grid-template-columns:1fr}
+    .works--wide .works__rail .work{flex:0 0 156px}
     .cta{flex-direction:column;align-items:flex-start}
     .rhead__name{font-size:26px}
   }
