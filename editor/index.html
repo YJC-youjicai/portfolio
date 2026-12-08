@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>雷奕晗 · 视频剪辑｜个人简历</title>
-<meta name="description" content="雷奕晗（有机菜）— 视频剪辑方向：口播精剪、宣传片、赛事纪实与漫剧成片。方向个人简历。">
+<meta name="description" content="雷奕晗（有机菜）— 视频剪辑方向：剪辑、字幕、配乐与调色，成片交付与作品集。方向个人简历。">
 <meta name="theme-color" content="#f8f6f2">
 <link rel="preconnect" href="https://miaoda.feishu.cn">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=Cormorant+Garamond:wght@300;400;500;600&display=swap">
@@ -259,7 +259,36 @@
   .works{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
   .work{border:1px solid var(--line);overflow:hidden;background:var(--panel);transition:.4s}
   .work:hover{border-color:rgba(255,255,255,.22);transform:translateY(-3px)}
-  .work__cv{position:relative;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .work__cv{position:relative;aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .work__cv--img{aspect-ratio:3/4;display:block}
+  .work__cv--img::before,.work__cv--img::after{display:none}
+  .work__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 26%;z-index:1;transition:transform .7s cubic-bezier(.2,.7,.3,1)}
+  .work:hover .work__img{transform:scale(1.045)}
+  .work__cv--img .work__kind{color:#f4eee2;background:rgba(12,10,8,.46);padding:5px 9px;border-radius:2px;letter-spacing:.18em}
+  .works__note{margin-top:14px;font-size:11.5px;letter-spacing:.1em;color:var(--muted)}
+  .work--open{cursor:pointer}
+  .work__hint{position:absolute;z-index:4;right:10px;bottom:10px;font-size:10px;letter-spacing:.14em;color:#f4eee2;background:rgba(12,10,8,.52);padding:5px 9px;border-radius:2px}
+  .viewer{position:fixed;inset:0;z-index:80;background:#0b0a09;display:none;flex-direction:column}
+  .viewer.on{display:flex}
+  .viewer__bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 20px;border-bottom:1px solid rgba(255,255,255,.14)}
+  .viewer__t{font-family:var(--serif);font-size:15px;letter-spacing:.12em;color:#efe6d8}
+  .viewer__t em{font-style:normal;font-size:11px;letter-spacing:.16em;color:#b9a37f;margin-left:8px}
+  .viewer__c{background:none;border:1px solid rgba(255,255,255,.3);color:#efe6d8;padding:6px 13px;font-size:11px;letter-spacing:.14em;cursor:pointer;font-family:inherit}
+  .viewer__c:hover{border-color:#c8a464;color:#e6c98f}
+  .viewer__body{flex:1;overflow-y:auto;padding:16px 20px 44px;-webkit-overflow-scrolling:touch}
+  .vgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+  .vgrid img{width:100%;display:block;border-radius:3px;background:#1a1714}
+  .vact{grid-column:1/-1;font-family:var(--display);font-size:10.5px;letter-spacing:.24em;color:#a9926c;margin:10px 0 2px}
+  .vact:first-child{margin-top:0}
+  .work__play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(12,10,8,.5);border:1px solid rgba(255,255,255,.55);color:#f6efe2;font-size:15px;padding-left:2px}
+  .work--video .work__img{filter:saturate(.92)}
+  .vplayer{position:fixed;inset:0;z-index:80;background:#0b0a09;display:none;flex-direction:column}
+  .vplayer.on{display:flex}
+  .vplayer__body{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px 20px 26px;gap:12px}
+  .vplayer video{max-height:calc(100vh - 150px);max-width:100%;border-radius:4px;background:#000;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+  .vplayer__note{font-size:11px;letter-spacing:.1em;color:#a9926c;text-align:center}
+  @media(max-width:1120px){.vgrid{grid-template-columns:repeat(4,1fr)}}
+  @media(max-width:760px){.vgrid{grid-template-columns:repeat(3,1fr)}.viewer__body{padding:12px 12px 40px}}
   .work__cv::before{content:"";position:absolute;inset:0;
     background:radial-gradient(circle at 28% 18%,var(--ac),transparent 62%),linear-gradient(145deg,var(--cover-a),var(--cover-b) 70%);opacity:var(--cover-o)}
   .work__cv::after{content:"";position:absolute;inset:0;
@@ -320,7 +349,7 @@
     .rhead__name{font-size:26px}
   }
   @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none!important} .blk{transition:none}.blk::after,.blk::before,.blk__t,.blk__rule{transition:none!important}}
-.switch a{display:inline-block;padding:6px 12px;font-size:11.5px;letter-spacing:.12em;color:var(--ink-dim);text-decoration:none}
+  .switch a{display:inline-block;padding:6px 12px;font-size:11.5px;letter-spacing:.12em;color:var(--ink-dim);text-decoration:none}
   .switch a:hover{color:var(--ac)}
 </style>
 </head>
@@ -341,9 +370,7 @@
 </header>
 
 <main>
-
-<!-- ===== 视图 1：总览 ===== -->
-<section class="view is-active" id="view-editor">
+<section class="view" id="view-editor">
   <div class="wrap resume">
 
     <div class="rhead">
@@ -514,15 +541,14 @@
     <div class="cta">
       <p class="cta__t">这份看完了？<em>换个方向看看</em></p>
       <div class="cta__btns">
-        <a class="btn" href="../director/">AI 短剧制作 →</a>
-        <a class="btn" href="../operator/">新媒体运营 →</a>
-        <a class="btn btn--solid" href="../">← 回到总览</a>
+        <a class="btn" href="#/director">AI 短剧制作 →</a>
+        <a class="btn" href="#/operator">新媒体运营 →</a>
+        <a class="btn btn--solid" href="#/">← 回到总览</a>
       </div>
     </div>
 
   </div>
 </section>
-
 </main>
 
 <footer>
@@ -594,6 +620,30 @@
       blk.insertBefore(box, jobs[0]);
       jobs.forEach(function(el){ box.appendChild(el); });
     });
+  })();
+
+  (function playerInit(){
+    var p = document.getElementById('vplayer'), card = document.getElementById('workVideo');
+    if(!p || !card) return;
+    var v = document.getElementById('vplayerVideo'), closeBtn = document.getElementById('vplayerClose');
+    function show(){ p.classList.add('on'); document.body.style.overflow='hidden'; v.play().catch(function(){}); }
+    function hide(){ p.classList.remove('on'); document.body.style.overflow=''; v.pause(); try{ v.currentTime = 0; }catch(e){} }
+    card.addEventListener('click', show);
+    if(closeBtn) closeBtn.addEventListener('click', hide);
+    p.addEventListener('click', function(e){ if(e.target === p) hide(); });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape') hide(); });
+  })();
+
+  (function viewerInit(){
+    var v = document.getElementById('viewer'), open = document.getElementById('workOpen');
+    if(!v || !open) return;
+    var closeBtn = document.getElementById('viewerClose');
+    function show(){ v.classList.add('on'); document.body.style.overflow='hidden'; v.querySelector('.viewer__body').scrollTop=0; }
+    function hide(){ v.classList.remove('on'); document.body.style.overflow=''; }
+    open.addEventListener('click', show);
+    if(closeBtn) closeBtn.addEventListener('click', hide);
+    v.addEventListener('click', function(e){ if(e.target === v) hide(); });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape') hide(); });
   })();
 
   var focusRaf = 0;
